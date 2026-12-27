@@ -1,0 +1,90 @@
+{
+  "username": "lijingiji1",
+  "shortName": "LIJIN",
+  "role": "Full-stack & AI engineer building scalable web apps and APIs",
+  "location": "Kerala, India",
+  "photo": "profile/photo.jpg",
+  "font": "profile/fonts/JetBrainsMono.ttf",
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portraitRamp": ["#FBF3EC", "#F1E2DD", "#F7C6BF", "#F08A80", "#E55353", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "ramp": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portraitRamp": ["#140A0B", "#24100F", "#5A0D12", "#9A1218", "#E1141A", "#F08A80", "#FBF3EC"]
+    }
+  },
+  "about": [
+    { "message": "feat: ship React & Node.js microservices at MicroTech", "date": "2025-01" },
+    { "message": "learn: build RAG pipelines with GPT-4 & Gemini APIs", "date": "2024-11" },
+    { "message": "feat: launch Energizer IoT billing & Django 100K+ APIs", "date": "2024-06" },
+    { "message": "init: start production SWE journey at CB Tech India", "date": "2024-01" }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Django", "slug": "django" },
+    { "name": "FastAPI", "slug": "fastapi" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Redis", "slug": "redis" },
+    { "name": "MongoDB", "slug": "mongodb" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Kubernetes", "slug": "kubernetes" },
+    { "name": "AWS", "slug": "amazonaws" },
+    { "name": "GraphQL", "slug": "graphql" },
+    { "name": "GitHub Actions", "slug": "githubactions" }
+  ],
+  "projects": [
+    {
+      "name": "initial-rwa-poc",
+      "url": "https://github.com/lijingiji1/initial-rwa-poc",
+      "description": "Real-world asset tokenization proof of concept written in TypeScript.",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["typescript", "web3", "poc"]
+    },
+    {
+      "name": "countdown-timer-ai",
+      "url": "https://github.com/lijingiji1/countdown-timer-ai",
+      "description": "AI-assisted countdown timer web app built with JavaScript.",
+      "language": "JavaScript",
+      "languageColor": "#F1E05A",
+      "tags": ["javascript", "ai", "web"]
+    },
+    {
+      "name": "Jewelers-Store",
+      "url": "https://github.com/lijingiji1/Jewelers-Store",
+      "description": "An ecommerce website for a jeweler storefront and product catalog.",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "tags": ["html", "ecommerce", "frontend"]
+    },
+    {
+      "name": "ecom",
+      "url": "https://github.com/lijingiji1/ecom",
+      "description": "Python-powered ecommerce backend prototype and store workflows.",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["python", "backend", "ecommerce"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "handle": "@lijingiji1", "url": "https://github.com/lijingiji1", "slug": "github" },
+    { "label": "LinkedIn", "handle": "in/lijin-giji", "url": "https://www.linkedin.com/in/lijin-giji/", "slug": "linkedin" },
+    { "label": "Email", "handle": "lijingiji2001@gmail.com", "url": "mailto:lijingiji2001@gmail.com", "slug": "gmail" },
+    { "label": "Repositories", "handle": "10 public repos", "url": "https://github.com/lijingiji1?tab=repositories", "slug": "git" }
+  ]
+}
