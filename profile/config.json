@@ -1,33 +1,50 @@
 {
   "username": "lijingiji1",
   "shortName": "LIJIN",
-  "role": "Full-stack & AI engineer building scalable web apps and APIs",
+  "fullName": "Lijin Giji",
+  "role": "Full-Stack & AI Engineer · Python · TypeScript · React · AWS",
   "location": "Kerala, India",
+  "subline": "English C2 · German B2 · Open to Global Roles & Remote",
   "photo": "profile/photo.jpg",
   "font": "profile/fonts/JetBrainsMono.ttf",
   "colors": {
     "light": {
-      "card": "#FBF3EC",
-      "border": "#EAD3CC",
-      "text": "#1E0B0C",
-      "secondary": "#7A5E5A",
-      "ramp": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
-      "portraitRamp": ["#FBF3EC", "#F1E2DD", "#F7C6BF", "#F08A80", "#E55353", "#E1141A", "#9A0B10"]
+      "card": "#FFFFFF",
+      "border": "#D8DEE4",
+      "surface": "#F6F8FA",
+      "text": "#0F172A",
+      "secondary": "#475569",
+      "accent": "#059669",
+      "accentSoft": "#ECFDF5",
+      "accentBorder": "#A7F3D0",
+      "ramp": ["#EBEDF0", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
+      "portraitRamp": ["#FFFFFF", "#E2E8F0", "#A7F3D0", "#34D399", "#059669", "#065F46", "#0F172A"]
     },
     "dark": {
-      "card": "#140A0B",
-      "border": "#2E1A1C",
-      "text": "#FBF3EC",
-      "secondary": "#A98F8B",
-      "ramp": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-      "portraitRamp": ["#140A0B", "#24100F", "#5A0D12", "#9A1218", "#E1141A", "#F08A80", "#FBF3EC"]
+      "card": "#0D1117",
+      "border": "#30363D",
+      "surface": "#161B22",
+      "text": "#F0F6FC",
+      "secondary": "#8B949E",
+      "accent": "#3FB950",
+      "accentSoft": "#0D2818",
+      "accentBorder": "#1E5631",
+      "ramp": ["#161B22", "#0E4429", "#006D32", "#26A641", "#39D353"],
+      "portraitRamp": ["#0D1117", "#161B22", "#0E4429", "#006D32", "#26A641", "#39D353", "#F0F6FC"]
     }
   },
+  "impact": [
+    { "value": "100K+", "label": "Daily API Requests" },
+    { "value": "99.9%", "label": "Production Uptime" },
+    { "value": "-30%", "label": "PostgreSQL Latency" },
+    { "value": "40%", "label": "Workflow Automation" }
+  ],
   "about": [
     { "message": "feat: ship React & Node.js microservices at MicroTech", "date": "2025-01" },
-    { "message": "learn: build RAG pipelines with GPT-4 & Gemini APIs", "date": "2024-11" },
-    { "message": "feat: launch Energizer IoT billing & Django 100K+ APIs", "date": "2024-06" },
-    { "message": "init: start production SWE journey at CB Tech India", "date": "2024-01" }
+    { "message": "cert: LLM Fine-tuning (DeepLearning.AI) & ML (Coursera)", "date": "2024-11" },
+    { "message": "feat: Django 100K+/day APIs & Redis (-20%) at CB Tech", "date": "2024-06" },
+    { "message": "award: Technical Excellence Award (2024) & IEDC Lead", "date": "2024-01" },
+    { "message": "edu: B.Tech CS, Dr APJ Abdul Kalam Tech Univ (2x Dean)", "date": "2023-08" }
   ],
   "stack": [
     { "name": "Python", "slug": "python" },
@@ -49,42 +66,90 @@
   ],
   "projects": [
     {
-      "name": "initial-rwa-poc",
-      "url": "https://github.com/lijingiji1/initial-rwa-poc",
-      "description": "Real-world asset tokenization proof of concept written in TypeScript.",
-      "language": "TypeScript",
-      "languageColor": "#3178C6",
-      "tags": ["typescript", "web3", "poc"]
+      "badge": "FEATURED BUILD",
+      "name": "Energizer — IoT Billing",
+      "url": "https://github.com/lijingiji1",
+      "description": "Cloud IoT energy billing & analytics dashboard on AWS Lambda, Docker, and Redis processing raw sensor streams.",
+      "metric": "100K+ pts/day · -35% errors",
+      "language": "Python",
+      "languageColor": "#3572A5",
+      "tags": ["aws-lambda", "docker", "redis"]
     },
     {
+      "badge": "FEATURED BUILD",
+      "name": "Healthcare Translation AI",
+      "url": "https://github.com/lijingiji1",
+      "description": "Real-time patient-clinician AI translation app using Gemini API with graceful degradation and WCAG 2.1 AA.",
+      "metric": "99.8% uptime · WCAG 2.1 AA",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["nextjs", "gemini-api", "a11y"]
+    },
+    {
+      "badge": "FEATURED BUILD",
+      "name": "Compass — Auction Platform",
+      "url": "https://github.com/lijingiji1",
+      "description": "Secure Ethereum auction platform with gas optimization, reentrancy protection, and Django real-time backend.",
+      "metric": "-40% disputes · -15% gas",
+      "language": "Solidity",
+      "languageColor": "#AA6746",
+      "tags": ["solidity", "web3js", "django"]
+    },
+    {
+      "badge": "GITHUB REPO",
+      "name": "initial-rwa-poc",
+      "url": "https://github.com/lijingiji1/initial-rwa-poc",
+      "description": "Real-world asset tokenization proof of concept engineered in strict TypeScript with modular architecture.",
+      "metric": "1 star · Public TypeScript",
+      "language": "TypeScript",
+      "languageColor": "#3178C6",
+      "tags": ["typescript", "rwa", "poc"]
+    },
+    {
+      "badge": "GITHUB REPO",
       "name": "countdown-timer-ai",
       "url": "https://github.com/lijingiji1/countdown-timer-ai",
-      "description": "AI-assisted countdown timer web app built with JavaScript.",
+      "description": "Interactive AI-assisted countdown timer web application focused on clean JS logic and responsive UX.",
+      "metric": "Public JavaScript Repo",
       "language": "JavaScript",
       "languageColor": "#F1E05A",
       "tags": ["javascript", "ai", "web"]
     },
     {
-      "name": "Jewelers-Store",
-      "url": "https://github.com/lijingiji1/Jewelers-Store",
-      "description": "An ecommerce website for a jeweler storefront and product catalog.",
-      "language": "HTML",
-      "languageColor": "#E34C26",
-      "tags": ["html", "ecommerce", "frontend"]
-    },
-    {
+      "badge": "GITHUB REPO",
       "name": "ecom",
       "url": "https://github.com/lijingiji1/ecom",
-      "description": "Python-powered ecommerce backend prototype and store workflows.",
+      "description": "Python-powered ecommerce backend prototype implementing catalog models, carts, and store API workflows.",
+      "metric": "Public Python Repo",
       "language": "Python",
       "languageColor": "#3572A5",
       "tags": ["python", "backend", "ecommerce"]
+    },
+    {
+      "badge": "GITHUB REPO",
+      "name": "Jewelers-Store",
+      "url": "https://github.com/lijingiji1/Jewelers-Store",
+      "description": "Responsive ecommerce storefront and product catalog built for a jewelry retail showcase.",
+      "metric": "Public HTML/CSS Repo",
+      "language": "HTML",
+      "languageColor": "#E34C26",
+      "tags": ["html", "frontend", "storefront"]
+    },
+    {
+      "badge": "GITHUB REPO",
+      "name": "helloweb",
+      "url": "https://github.com/lijingiji1/helloweb",
+      "description": "Server-side Java web application covering HTTP request handling, routing, and core web architecture.",
+      "metric": "Public Java Repo",
+      "language": "Java",
+      "languageColor": "#B07219",
+      "tags": ["java", "backend", "web"]
     }
   ],
   "links": [
     { "label": "GitHub", "handle": "@lijingiji1", "url": "https://github.com/lijingiji1", "slug": "github" },
     { "label": "LinkedIn", "handle": "in/lijin-giji", "url": "https://www.linkedin.com/in/lijin-giji/", "slug": "linkedin" },
     { "label": "Email", "handle": "lijingiji2001@gmail.com", "url": "mailto:lijingiji2001@gmail.com", "slug": "gmail" },
-    { "label": "Repositories", "handle": "10 public repos", "url": "https://github.com/lijingiji1?tab=repositories", "slug": "git" }
+    { "label": "All Repos", "handle": "10 public repos", "url": "https://github.com/lijingiji1?tab=repositories", "slug": "git" }
   ]
 }
